@@ -43,9 +43,9 @@
     {
       "name": "Team",
       "monthly": 29,
-      "yearly": 260,
+      "yearly": 278,
       "cta": "Start free",
-      "highlight": true,
+      "highlight": false,
       "features": [
         "15 books",
         "Everything in Growth",

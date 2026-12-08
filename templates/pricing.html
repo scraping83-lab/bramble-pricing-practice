@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>$product | Pricing</title>
+<style>
+  body { font-family: Inter, Arial, sans-serif; background: #F6F4EF; color: #1F2A30; margin: 0; padding: 3rem 1rem; }
+  main { max-width: 60rem; margin: 0 auto; }
+  h1 { font-weight: 600; margin: 0 0 0.25rem; }
+  .lead { color: #5E6B73; margin: 0 0 1.5rem; }
+  .toggle { display: inline-flex; border: 1px solid #D5D9D3; border-radius: 999px; padding: 4px; background: #FFFFFF; margin-bottom: 2rem; }
+  .toggle button { border: 0; background: transparent; padding: 8px 18px; border-radius: 999px; font: inherit; cursor: pointer; color: #5E6B73; }
+  .toggle button.on { background: #1F5E4A; color: #FFFFFF; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
+  .plan { background: #FFFFFF; border: 1px solid #E1E3DD; border-radius: 14px; padding: 24px; }
+  .plan.highlight { border: 2px solid #1F5E4A; box-shadow: 0 10px 30px rgba(31, 94, 74, 0.15); }
+  .plan h3 { margin: 0 0 8px; font-weight: 600; }
+  .price { margin: 0 0 16px; }
+  .amount { font-size: 2.2rem; font-weight: 700; }
+  .per { color: #5E6B73; margin-left: 4px; }
+  .cta { display: block; text-align: center; background: #1F5E4A; color: #FFFFFF; text-decoration: none; padding: 10px; border-radius: 8px; font-weight: 600; margin-bottom: 16px; }
+  .plan.highlight .cta { background: #C2531B; }
+  ul { list-style: none; padding: 0; margin: 0; }
+  li { padding: 6px 0 6px 24px; position: relative; }
+  li::before { content: "\2713"; position: absolute; left: 0; color: #1F5E4A; font-weight: 700; }
+</style>
+</head>
+<body>
+<main>
+$body
+</main>
+<script>
+  const buttons = document.querySelectorAll('.toggle button');
+  buttons.forEach((button) => {
+    button.onclick = () => {
+      buttons.forEach((other) => other.classList.toggle('on', other === button));
+      const yearly = button.id === 'yearly';
+      document.querySelectorAll('.plan').forEach((card) => {
+        card.querySelector('.amount').textContent = '$$' + (yearly ? card.dataset.yearly : card.dataset.monthly);
+        card.querySelector('.per').textContent = yearly ? '/yr' : '/mo';
+      });
+    };
+  });
+</script>
+</body>
+</html>

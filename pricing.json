@@ -1,0 +1,30 @@
+{
+  "product": "Bramble Books",
+  "yearly_discount": 0.8,
+  "plans": [
+    {
+      "name": "Starter",
+      "monthly": 9,
+      "yearly": 86,
+      "cta": "Start free",
+      "highlight": false,
+      "features": ["1 book", "Invoicing", "Bank sync"]
+    },
+    {
+      "name": "Growth",
+      "monthly": 19,
+      "yearly": 182,
+      "cta": "Start free",
+      "highlight": true,
+      "features": ["5 books", "Everything in Starter", "Receipt capture", "Quarterly reports"]
+    },
+    {
+      "name": "Scale",
+      "monthly": 49,
+      "yearly": 470,
+      "cta": "Talk to sales",
+      "highlight": false,
+      "features": ["Unlimited books", "Everything in Growth", "Multi-currency", "Priority support"]
+    }
+  ]
+}

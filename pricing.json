@@ -8,7 +8,11 @@
       "yearly": 86,
       "cta": "Start free",
       "highlight": false,
-      "features": ["1 book", "Invoicing", "Bank sync"]
+      "features": [
+        "1 book",
+        "Invoicing",
+        "Bank sync"
+      ]
     },
     {
       "name": "Growth",
@@ -16,7 +20,12 @@
       "yearly": 182,
       "cta": "Start free",
       "highlight": true,
-      "features": ["5 books", "Everything in Starter", "Receipt capture", "Quarterly reports"]
+      "features": [
+        "5 books",
+        "Everything in Starter",
+        "Receipt capture",
+        "Quarterly reports"
+      ]
     },
     {
       "name": "Scale",
@@ -24,7 +33,24 @@
       "yearly": 470,
       "cta": "Talk to sales",
       "highlight": false,
-      "features": ["Unlimited books", "Everything in Growth", "Multi-currency", "Priority support"]
+      "features": [
+        "Unlimited books",
+        "Everything in Growth",
+        "Multi-currency",
+        "Priority support"
+      ]
+    },
+    {
+      "name": "Team",
+      "monthly": 29,
+      "yearly": 278,
+      "cta": "Start free",
+      "highlight": false,
+      "features": [
+        "15 books",
+        "Everything in Growth",
+        "Team roles"
+      ]
     }
   ]
 }
